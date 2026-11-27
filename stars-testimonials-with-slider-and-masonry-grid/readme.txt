@@ -1,9 +1,9 @@
 === Stars Testimonials — Responsive Reviews & Star Ratings ===
 Contributors: galdub, tomeraharon, premio
 Tags: testimonials, reviews, customers reviews, collect reviews, collect testimonials
-Requires at least: 4.7
-Tested up to: 7.1
-Stable tag: 3.3.5
+Requires at least: 3.5
+Tested up to: 7.2
+Stable tag: 3.3.6
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Plugin URI: https://premio.io/downloads/stars-testimonials/
@@ -179,6 +179,9 @@ Just follow our <a href="https://premio.io/wordpress-premio-pro-version-installa
 4. More awesome templates are available with the Pro version
 
 == Changelog ==
+
+= 3.3.6 =
+Fixed an issue that caused testimonial images to display incorrectly.
 
 = 3.3.5 =
 Removed disallowed files, documented external services, corrected internationalization, strengthened nonces, sanitization, escaping, and other bug fixes
